@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+}
+
+.header{
+    background-color: green;
+    color: white;
+    padding: 10px 0;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo img{
+    height: 50px;
+    width: 100px;
+    margin-left: 20px;
+}
+
+.header .navbar a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.header .navbar a:hover{
+    background-color: whitesmoke;
+    color: gray;
+    padding: 10px 10px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+
+.Welcome-section{
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-around;
+}
+.Welcome-section .Welcome-text{
+    color: gray;
+    align-self: center auto;
+    font-size: 36px;
+    width: 45%;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.Welcome-section .Welcome-text h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+    background-color: black;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

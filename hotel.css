@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightblue;
+}
+.header{
+    background-color: navy;
+    color: white;
+    padding: 10px 0;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo .img{
+    height: 20px;
+    margin-left: 20px;
+    width: 10px;
+}
+
+.header .navbar a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.header .navbar #login{
+    background-color: darkorange;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.header .navbar a:hover{
+    background-color: white;
+    color: navy;
+    padding: 10px 10px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+.header .navbar #login:hover{
+    background-color: white;
+    color: darkorange;
+    padding: 10px 10px;
+    border-radius: 5px;
+    transition: 0.4s;
+}
+.Welcome-section{
+    background-image: url(hotel\ image\ 1.jpg);
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: space-around;
+}
+.Welcome-section .Welcome-text{
+    color: white;
+    align-self: center;
+    font-size: 36px;
+    width: 45%;
+    text-align: center;
+    background-color: rgb(0, 0, 0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+.Welcome-section .Welcome-text h1{
+    margin-bottom: 20px;
+    font-size: 40px;
+    background: -webkit-linear-gradient(45deg, white, darkorange);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.Welcome-section .Welcome-cards{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-self: center;
+    width: 45%;
+}
+
+.Welcome-section .Welcome-cards .card{
+    background-color: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    flex: 1;
+}
+
